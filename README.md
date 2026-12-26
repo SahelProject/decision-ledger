@@ -49,11 +49,11 @@ Asking several AI personas and merging their answers is a popular approach, and 
 
 So this skill uses one agent by default, and answers small matters of taste in a couple of sentences. For decisions that are costly and hard to undo, it adds three sub-agents with separate jobs: check the facts, explain a future failure, and find the cheapest test. None of them votes.
 
-## Does it work?
+## Tests
 
-Not proven yet. [evals/](evals/README.md) holds ten test decisions and a blind scoring method for comparing the skill with plain Claude. Results will be published there, including the cases it loses.
+The ledger script has automated tests that run on Windows and Linux: `python3 -m unittest discover -s tests`
 
-What is tested is the ledger script: `python3 -m unittest discover -s tests`
+To compare the skill with plain Claude yourself, use the ten sample decisions and the blind scoring method in [evals/](evals/README.md). Results from other people are welcome.
 
 ## Limits
 

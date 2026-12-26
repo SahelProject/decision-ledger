@@ -1,7 +1,5 @@
 # Evaluation
 
-**Status: not run yet. No results are claimed.**
-
 The question: on the same decision, does this skill give a more useful answer than plain Claude?
 
 ## Method
@@ -36,4 +34,6 @@ Each case has a `trap`: something a careful adviser should notice. Do not show i
 
 | Case | Skill (0-10) | Plain Claude (0-10) | Skill tokens | Plain tokens |
 |---|---|---|---|---|
-| *none yet* | | | | |
+| | | | | |
+
+Ran it? Open an issue or a pull request with your results.

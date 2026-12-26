@@ -39,9 +39,9 @@ El script necesita Python 3.9 o posterior. En Windows, escribe `python` en lugar
 - «¿Qué decisiones toca revisar?»
 - «¿Qué tal son mis predicciones?»
 
-## ¿Funciona?
+## Pruebas
 
-Todavía no está demostrado. En [evals](evals/README.md) hay diez decisiones de prueba y un método de evaluación a ciegas para comparar la skill con Claude sin ella. Los resultados se publicarán ahí, incluidos los casos en que pierda.
+El script del registro tiene pruebas automáticas en Windows y Linux. Si quieres comparar la skill con Claude sin ella, en [evals](evals/README.md) hay diez decisiones de ejemplo y un método de evaluación a ciegas. Se agradecen los resultados de otras personas.
 
 ## Límites
 
