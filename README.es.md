@@ -28,7 +28,7 @@ Le pides consejo a una IA y responde con seguridad. Meses después, nadie lo rev
 git clone https://github.com/SahelProject/decision-ledger ~/.claude/skills/decision-ledger
 ```
 
-**App de Claude:** descarga `decision-ledger.skill` desde la página de Releases y súbelo como skill, si tu plan u organización lo permite. Allí los archivos pueden no conservarse entre chats, así que Claude te entrega el registro para que lo guardes y lo adjuntes la próxima vez.
+**App de Claude:** descarga [`decision-ledger.skill`](https://github.com/SahelProject/decision-ledger/raw/main/dist/decision-ledger.skill) y súbelo como skill, si tu plan u organización lo permite. Allí los archivos pueden no conservarse entre chats, así que Claude te entrega el registro para que lo guardes y lo adjuntes la próxima vez.
 
 El script necesita Python 3.9 o posterior. En Windows, escribe `python` en lugar de `python3`.
 

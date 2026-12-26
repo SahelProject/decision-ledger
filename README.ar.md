@@ -34,7 +34,7 @@ git clone https://github.com/SahelProject/decision-ledger ~/.claude/skills/decis
 
 <div dir="rtl">
 
-**في تطبيق Claude:** نزّل ملف `decision-ledger.skill` من صفحة Releases وارفعه كمهارة، إذا كانت خطتك أو مؤسستك تسمح بذلك. قد لا تبقى الملفات هناك بين المحادثات، لذلك يعطيك Claude ملف السجل لتحتفظ به وترفقه في المرة التالية.
+**في تطبيق Claude:** نزّل ملف [`decision-ledger.skill`](https://github.com/SahelProject/decision-ledger/raw/main/dist/decision-ledger.skill) وارفعه كمهارة، إذا كانت خطتك أو مؤسستك تسمح بذلك. قد لا تبقى الملفات هناك بين المحادثات، لذلك يعطيك Claude ملف السجل لتحتفظ به وترفقه في المرة التالية.
 
 يحتاج السكربت إلى Python 3.9 أو أحدث. وفي Windows اكتب `python` بدلاً من `python3`.
 

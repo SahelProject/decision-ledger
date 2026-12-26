@@ -28,7 +28,7 @@ Ask an AI for advice and you get a confident answer. Months later, nobody checks
 git clone https://github.com/SahelProject/decision-ledger ~/.claude/skills/decision-ledger
 ```
 
-**Claude app:** download `decision-ledger.skill` from the Releases page and upload it as a skill, if your plan and organization allow it. Files may not last between chats there, so Claude hands you the ledger file to keep and attach next time.
+**Claude app:** download [`decision-ledger.skill`](https://github.com/SahelProject/decision-ledger/raw/main/dist/decision-ledger.skill) and upload it as a skill, if your plan and organization allow it. Files may not last between chats there, so Claude hands you the ledger file to keep and attach next time.
 
 The ledger script needs Python 3.9 or later. On Windows, type `python` where the examples say `python3`.
 
